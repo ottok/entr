@@ -9,6 +9,11 @@ License: ISC
 Files: missing/sys/event.h
 Copyright: 1999-2001, Jonathan Lemon <jlemon@FreeBSD.org>
 License: BSD-2-Clause
+Comment:
+ Upstream removed the inline copyright notice and license text from this file
+ in version 5.9 and relies on the LICENSE file, which no longer mentions it.
+ Apart from the removed header the file is identical to the one in 5.8, so the
+ original copyright and license are still recorded here.
 
 Files: debian/*
 Copyright:
